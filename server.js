@@ -19,8 +19,6 @@ app.use(
       defaultSrc: ["'self'"],
       scriptSrc: [
         "'self'",
-        "'unsafe-inline'",
-        "'wasm-unsafe-eval'",
         "'unsafe-eval'",
         "blob:",
       ],
